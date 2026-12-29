@@ -1,0 +1,72 @@
+/**
+ * Quotmira - editor-only layout.
+ */
+
+.quotmira-qc-editor {
+	display: grid;
+	gap: 1.25rem;
+	padding: 1.25rem;
+	border: 1px dashed #c3c4c7;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.quotmira-qc-editor__fields {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.quotmira-qc-editor__field {
+	display: grid;
+	gap: 0.75rem;
+	padding: 0.875rem;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.quotmira-qc-editor__field-head {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.quotmira-qc-editor__field-actions {
+	display: flex;
+	gap: 0.25rem;
+}
+
+.quotmira-qc-editor__range {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+	gap: 0.75rem;
+}
+
+.quotmira-qc-editor__options {
+	display: grid;
+	gap: 0.5rem;
+	padding: 0.75rem;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.quotmira-qc-editor__option {
+	display: grid;
+	grid-template-columns: 1fr 110px auto;
+	gap: 0.5rem;
+	align-items: end;
+}
+
+.quotmira-qc-editor__legend {
+	margin: 0;
+	font-size: 12px;
+	color: #646970;
+}
+
+.quotmira-qc-editor__preview {
+	padding: 1rem;
+	border-radius: 6px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+}

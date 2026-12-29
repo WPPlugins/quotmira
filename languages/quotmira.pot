@@ -1,0 +1,364 @@
+# Copyright (C) 2026 Quotmira
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-20T06:11:43+00:00\n"
+"Project-Id-Version: Quotmira Quote & Price Calculator 0.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/quotmira\n"
+"X-Domain: quotmira\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: quotmira.php:3
+msgid "Quotmira Quote & Price Calculator"
+msgstr ""
+
+#. Description of the plugin
+#: quotmira.php:4
+msgid "A block-native quote and price calculator with a live total, real arithmetic and RTL support."
+msgstr ""
+
+#. Author of the plugin
+#: quotmira.php:8
+msgid "Quotmira"
+msgstr ""
+
+#. translators: %s: the error message.
+#: blocks/quote-calculator/render.php:78
+#, php-format
+msgid "This calculator is not set up correctly: %s"
+msgstr ""
+
+#: blocks/quote-calculator/render.php:183
+#: assets/js/editor.js:344
+msgid "Total"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:142
+#: includes/class-quotmira-qc-fields.php:221
+msgid "Standard"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:188
+msgid "Width"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:198
+msgid "Height"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:208
+#: includes/class-quotmira-qc-plugin.php:162
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:217
+msgid "Finish"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:225
+msgid "Matte"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:229
+msgid "Gloss"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:237
+msgid "Add installation"
+msgstr ""
+
+#: includes/class-quotmira-qc-fields.php:238
+msgid "Adds 250 to the total."
+msgstr ""
+
+#. translators: %s: the part of the formula that could not be read.
+#: includes/class-quotmira-qc-formula.php:101
+#, php-format
+msgid "Unexpected text \"%s\" in the formula."
+msgstr ""
+
+#. translators: %s: expected operator.
+#: includes/class-quotmira-qc-formula.php:177
+#, php-format
+msgid "Expected \"%s\" in the formula."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:193
+msgid "The formula nests too deeply."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:208
+msgid "The formula must be text."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:211
+msgid "The formula is too long."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:219
+msgid "The formula is empty."
+msgstr ""
+
+#. translators: %s: the unexpected token.
+#: includes/class-quotmira-qc-formula.php:228
+#: includes/class-quotmira-qc-formula.php:420
+#, php-format
+msgid "Unexpected \"%s\" in the formula."
+msgstr ""
+
+#. translators: %s: function name.
+#: includes/class-quotmira-qc-formula.php:371
+#, php-format
+msgid "Unknown function \"%s\"."
+msgstr ""
+
+#. translators: 1: function name, 2: number of arguments given.
+#: includes/class-quotmira-qc-formula.php:396
+#, php-format
+msgid "\"%1$s\" was given %2$d values, which is the wrong number."
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/class-quotmira-qc-formula.php:492
+#: includes/class-quotmira-qc-formula.php:667
+#, php-format
+msgid "The formula uses \"%s\", which is not a field in this calculator."
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/class-quotmira-qc-formula.php:505
+#, php-format
+msgid "The value of \"%s\" is not a number."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:534
+#: includes/class-quotmira-qc-formula.php:539
+msgid "The formula divides by zero."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:587
+msgid "The formula could not be read."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:628
+msgid "The formula takes the square root of a negative number."
+msgstr ""
+
+#: includes/class-quotmira-qc-formula.php:633
+msgid "Unknown function."
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:161
+msgid "Number"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:163
+msgid "Select"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:164
+msgid "Checkbox"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:165
+msgid "Slider"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:166
+msgid "Size and price matrix"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:229
+msgid "The formula produced a total that is not a number."
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:266
+msgid "Yes"
+msgstr ""
+
+#: includes/class-quotmira-qc-plugin.php:266
+msgid "No"
+msgstr ""
+
+#: assets/js/editor.js:99
+#: assets/js/editor.js:136
+msgid "Label"
+msgstr ""
+
+#: assets/js/editor.js:108
+msgid "Type"
+msgstr ""
+
+#: assets/js/editor.js:118
+msgid "Name used in the formula"
+msgstr ""
+
+#: assets/js/editor.js:119
+msgid "Letters, numbers and underscores. No spaces."
+msgstr ""
+
+#: assets/js/editor.js:132
+msgid "Options, with the value the formula reads"
+msgstr ""
+
+#: assets/js/editor.js:146
+msgid "Value"
+msgstr ""
+
+#: assets/js/editor.js:164
+msgid "Remove"
+msgstr ""
+
+#: assets/js/editor.js:170
+msgid "New option"
+msgstr ""
+
+#: assets/js/editor.js:172
+msgid "Add option"
+msgstr ""
+
+#: assets/js/editor.js:179
+msgid "Minimum"
+msgstr ""
+
+#: assets/js/editor.js:188
+msgid "Maximum"
+msgstr ""
+
+#: assets/js/editor.js:197
+msgid "Step"
+msgstr ""
+
+#: assets/js/editor.js:206
+msgid "Unit"
+msgstr ""
+
+#: assets/js/editor.js:218
+msgid "Starting value"
+msgstr ""
+
+#: assets/js/editor.js:229
+msgid "Field"
+msgstr ""
+
+#: assets/js/editor.js:237
+msgid "Move up"
+msgstr ""
+
+#: assets/js/editor.js:245
+msgid "Move down"
+msgstr ""
+
+#: assets/js/editor.js:254
+msgid "Delete"
+msgstr ""
+
+#: assets/js/editor.js:321
+msgid "New field"
+msgstr ""
+
+#: assets/js/editor.js:346
+msgid "Total label"
+msgstr ""
+
+#: assets/js/editor.js:354
+msgid "Currency"
+msgstr ""
+
+#: assets/js/editor.js:363
+msgid "Symbol position"
+msgstr ""
+
+#: assets/js/editor.js:366
+msgid "Follow the site language"
+msgstr ""
+
+#: assets/js/editor.js:367
+msgid "Before the number"
+msgstr ""
+
+#: assets/js/editor.js:368
+msgid "After the number"
+msgstr ""
+
+#: assets/js/editor.js:376
+msgid "Decimal places"
+msgstr ""
+
+#: assets/js/editor.js:386
+msgid "Show the selections under the total"
+msgstr ""
+
+#: assets/js/editor.js:394
+msgid "Note under the calculator"
+msgstr ""
+
+#: assets/js/editor.js:402
+msgid "Formula"
+msgstr ""
+
+#: assets/js/editor.js:404
+msgid "The formula reads correctly."
+msgstr ""
+
+#: assets/js/editor.js:407
+msgid "Total ="
+msgstr ""
+
+#: assets/js/editor.js:408
+msgid "Use field names, + - * / % ^, brackets, comparisons and min, max, round, ceil, floor, abs, pow, sqrt, if. Example: width * height / 10000 * 900 * quantity + install * 250"
+msgstr ""
+
+#: assets/js/editor.js:416
+msgid "Available names: "
+msgstr ""
+
+#: assets/js/editor.js:423
+msgid "This site has reached the number of calculators it allows."
+msgstr ""
+
+#: assets/js/editor.js:437
+msgid "Add field"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block title"
+msgid "Quote Calculator"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block description"
+msgid "A price calculator with real arithmetic and a live total that updates as the visitor types."
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block keyword"
+msgid "calculator"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block keyword"
+msgid "estimate"
+msgstr ""
+
+#: blocks/quote-calculator/block.json
+msgctxt "block keyword"
+msgid "pricing"
+msgstr ""

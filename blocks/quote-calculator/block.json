@@ -1,0 +1,59 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "quotmira/quote-calculator",
+	"title": "Quote Calculator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "A price calculator with real arithmetic and a live total that updates as the visitor types.",
+	"keywords": [ "calculator", "quote", "price", "estimate", "pricing" ],
+	"textdomain": "quotmira",
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"attributes": {
+		"fields": {
+			"type": "array",
+			"default": []
+		},
+		"formula": {
+			"type": "string",
+			"default": "width * height / 10000 * 900 * quantity + finish * quantity + install * 250"
+		},
+		"currency": {
+			"type": "string",
+			"default": "USD"
+		},
+		"decimals": {
+			"type": "number",
+			"default": 2
+		},
+		"symbolPosition": {
+			"type": "string",
+			"default": "auto"
+		},
+		"totalLabel": {
+			"type": "string",
+			"default": "Estimated total"
+		},
+		"showBreakdown": {
+			"type": "boolean",
+			"default": true
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "quotmira-qc-editor",
+	"viewScript": "quotmira-qc-view",
+	"style": "quotmira-qc-style",
+	"editorStyle": "quotmira-qc-editor-style",
+	"render": "file:./render.php"
+}
